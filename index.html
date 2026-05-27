@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Attendance Management System</title>
+
+    <!-- External CSS -->
+     <link rel="stylesheet" href="style.css" />
+    
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Attendance System</h2>
+
+        <ul>
+            <li>Dashboard</li>
+            <li>Students</li>
+            <li>Attendance</li>
+            <li>Reports</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Student Attendance Management</h1>
+        </div>
+
+        <!-- Attendance Table -->
+        <div class="card">
+            <h2>Today's Attendance</h2>
+
+            <table>
+                <tr>
+                    <th>ID</th>
+                    <th>Student Name</th>
+                    <th>Class</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>Ranjini R</td>
+                    <td>MSC CS</td>
+                    <td class="present">Present</td>
+                    <td>
+                        <button class="button-present">Present</button>
+                        <button class="button-absent">Absent</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Preethi D</td>
+                    <td>MSC CS</td>
+                    <td class="absent">Absent</td>
+                    <td>
+                        <button class="button-present">Present</button>
+                        <button class="button-absent">Absent</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Pavithra S</td>
+                    <td>MSC CS</td>
+                    <td class="present">Present</td>
+                    <td>
+                        <button class="button-present">Present</button>
+                        <button class="button-absent">Absent</button>
+                    </td>
+                </tr>
+
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>
